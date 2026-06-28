@@ -1,0 +1,6 @@
+{
+  "name": "HG CATERING",
+  "description": "Servicios de catering premium y organización de eventos de lujo en Puerto Maldonado, Perú.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
